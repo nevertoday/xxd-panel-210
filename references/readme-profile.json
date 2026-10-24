@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 210｜Cool Minimal Conceptual Photo Collage: shrinks a photo's subject into a small photographic collage element, surrounded by a few fine outlines, free hand-drawn lines, minimal geometric shapes, small speech bubbles or symbolic marks like passing thoughts or notes, with the rest left open. On a pale grey-white or misty white ground, one low-saturation cool blue or grey-blue taken from the photo unifies lines, text and small shapes, the subject keeps a little soft natural colour, and a tiny touch of peach-orange or apricot adds warmth. A few words, short phrases or bubble-like fragments in a thin, slightly irregular type sit among the lines and whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-210 or asks for minimal conceptual collage, visual-note or cool-toned photo-and-doodle illustration from a photo.",
+  "short_description": "冷调轻量概念拼贴：把照片主体缩小成摄影拼贴，配冷蓝手绘线条、小气泡和符号，大片留白",
+  "zh-CN": {
+    "name": "冷调轻量概念拼贴",
+    "tagline": "把照片主体缩成一小块摄影拼贴，配上冷蓝色的手绘线条、小气泡和符号。",
+    "look": "主体被故意缩小，以摄影式拼贴呈现，周围有少量细线轮廓、自由手绘线条、极简几何形、小气泡或符号，像思绪、注释或记忆残片，其余大面积留空。底色是浅灰白或雾白，线条、文字和局部图形统一用一种低饱和的冷蓝或灰蓝，主体保留少量柔和的自然色，再用极小面积的粉橘或杏色点一下。几个字、短句或气泡式片段用纤细、略不规则的字体落在留白和线条之间。",
+    "traits": [
+      "摄影拼贴",
+      "手绘线条",
+      "冷蓝主导色",
+      "小体量主体",
+      "高留白"
+    ],
+    "good": [
+      "有一个明确主体的照片：一个人、一只猫、一把椅子、一杯咖啡",
+      "带一点情绪或念头的瞬间：发呆、望向窗外、等车",
+      "想做概念插画、杂志配图或视觉笔记的照片"
+    ],
+    "poor": [
+      "多个主体并重、需要讲完整故事的照片：合影、活动现场",
+      "想保留浓烈原色的照片，线条和文字会统一成冷蓝",
+      "想要满版插画、卡通或 3D 效果的需求"
+    ]
+  },
+  "en": {
+    "name": "Cool Minimal Conceptual Photo Collage",
+    "tagline": "Shrinks a photo's subject into a small photo collage with cool blue doodles, bubbles and symbols.",
+    "look": "The subject is deliberately made small and shown as a photographic collage piece, with a few fine outlines, free hand-drawn lines, minimal geometric shapes, small speech bubbles or symbols around it, like passing thoughts, notes or scraps of memory, while most of the space stays empty. The ground is pale grey-white or misty white; lines, text and small shapes share one low-saturation cool blue or grey-blue, the subject keeps a little soft natural colour, and a tiny touch of peach-orange or apricot adds warmth. A few words, short phrases or bubble-like fragments in a thin, slightly irregular typeface sit among the whitespace and lines.",
+    "traits": [
+      "Photo collage",
+      "Hand-drawn lines",
+      "Cool blue key colour",
+      "Small subject",
+      "High whitespace"
+    ],
+    "good": [
+      "Photos with one clear subject: a person, a cat, a chair, a cup of coffee",
+      "Moments carrying a mood or a thought: daydreaming, looking out of a window, waiting for a bus",
+      "Photos you want as a conceptual illustration, magazine image or visual note"
+    ],
+    "poor": [
+      "Photos with several equal subjects that need a full story told: group photos, event scenes",
+      "Photos whose strong colours you want to keep, since lines and text are unified in cool blue",
+      "Requests for a full-frame illustration, cartoons or 3D"
+    ]
+  },
+  "ja": {
+    "name": "寒色の軽やかな概念コラージュ",
+    "tagline": "写真の主役を小さな写真コラージュにし、寒色の青の手描き線、小さな吹き出し、記号を添えます。",
+    "look": "主役はあえて小さくし、写真のコラージュとして見せます。周りには細い輪郭線、自由な手描きの線、ごく簡潔な幾何学形、小さな吹き出しや記号が少しだけあり、考えごとや注釈、記憶のかけらのように現れ、残りの大部分は空けておきます。地は淡いグレーがかった白か霧のような白で、線、文字、小さな図形は写真から取った低彩度の寒色の青か灰青一色でそろえ、主役には柔らかな自然の色を少し残し、ピーチオレンジや杏色をごく小さく差して温かみを添えます。数文字の言葉、短い文、吹き出しのような断片を、細く少し不揃いな書体で余白と線の間に置きます。",
+    "traits": [
+      "写真コラージュ",
+      "手描きの線",
+      "寒色の青が主色",
+      "小さな主役",
+      "広い余白"
+    ],
+    "good": [
+      "はっきりした主役が一つある写真：一人の人、猫、椅子、一杯のコーヒー",
+      "少し気分や思いが感じられる瞬間：ぼんやりする、窓の外を眺める、バスを待つ",
+      "コンセプトイラスト、雑誌の挿絵、ビジュアルノートにしたい写真"
+    ],
+    "poor": [
+      "主役が複数並び、物語全体を伝える必要がある写真：集合写真、イベント会場",
+      "強い元の色を残したい写真（線と文字は寒色の青にそろえられます）",
+      "画面いっぱいのイラスト、漫画風、3D を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "차가운 색의 가벼운 개념 콜라주",
+    "tagline": "사진의 주인공을 작은 사진 콜라주 조각으로 줄이고, 차가운 파랑의 손그림 선과 작은 말풍선, 기호를 더합니다.",
+    "look": "주인공은 일부러 작게 만들어 사진 콜라주 조각으로 보여 주고, 둘레에는 가는 윤곽선, 자유로운 손그림 선, 아주 단순한 기하 도형, 작은 말풍선이나 기호가 조금 있어 스치는 생각, 메모, 기억의 조각처럼 나타나며, 나머지 대부분은 비워 둡니다. 바탕은 연한 회백색이나 안개 같은 흰색이고, 선, 글자, 작은 도형은 사진에서 가져온 저채도의 차가운 파랑이나 회청색 한 가지로 맞추며, 주인공에는 부드러운 자연색을 조금 남기고 복숭아빛 주황이나 살구색을 아주 작게 더해 따뜻함을 줍니다. 몇 글자의 단어, 짧은 문장, 말풍선 같은 조각을 가늘고 살짝 불규칙한 글꼴로 여백과 선 사이에 둡니다.",
+    "traits": [
+      "사진 콜라주",
+      "손그림 선",
+      "차가운 파랑 주색",
+      "작은 주인공",
+      "넓은 여백"
+    ],
+    "good": [
+      "분명한 주인공이 하나 있는 사진: 한 사람, 고양이, 의자, 커피 한 잔",
+      "기분이나 생각이 묻어나는 순간: 멍하니 있기, 창밖 바라보기, 버스 기다리기",
+      "개념 일러스트, 잡지 삽화, 비주얼 노트로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "주인공이 여럿이라 이야기 전체를 전해야 하는 사진: 단체 사진, 행사 현장",
+      "강한 원래 색을 지키고 싶은 사진(선과 글자는 차가운 파랑으로 통일됩니다)",
+      "꽉 찬 일러스트, 만화풍, 3D 효과를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "كولاج تصويري مفاهيمي خفيف وبارد",
+    "tagline": "يصغّر عنصر الصورة إلى قطعة كولاج فوتوغرافي صغيرة، مع خطوط يدوية زرقاء باردة وفقاعات كلام صغيرة ورموز.",
+    "look": "يُصغَّر العنصر عمداً ويُعرض قطعةَ كولاج فوتوغرافي، تحيط بها بضعة خطوط خارجية رفيعة وخطوط يدوية حرة وأشكال هندسية بسيطة جداً وفقاعات كلام صغيرة أو رموز، كأنها أفكار عابرة أو ملاحظات أو قصاصات من الذاكرة، ويبقى معظم المكان خالياً. الأرضية أبيض رمادي فاتح أو أبيض ضبابي؛ وتشترك الخطوط والنص والأشكال الصغيرة في لون واحد أزرق بارد أو أزرق رمادي قليل التشبع مأخوذ من الصورة، ويحتفظ العنصر بقليل من ألوانه الطبيعية الناعمة، وتضيف لمسة صغيرة جداً من البرتقالي الخوخي أو المشمشي دفئاً. تستقر كلمات قليلة أو عبارات قصيرة أو شذرات تشبه فقاعات الكلام، بخط رفيع غير منتظم قليلاً، بين الفراغ والخطوط.",
+    "traits": [
+      "كولاج فوتوغرافي",
+      "خطوط يدوية",
+      "أزرق بارد رئيسي",
+      "عنصر صغير",
+      "فراغ واسع"
+    ],
+    "good": [
+      "صور فيها عنصر واحد واضح: شخص، قطة، كرسي، فنجان قهوة",
+      "لحظات تحمل مزاجاً أو فكرة: السرحان، النظر من النافذة، انتظار الحافلة",
+      "صور تريدها رسماً مفاهيمياً أو صورة لمجلة أو ملاحظة بصرية"
+    ],
+    "poor": [
+      "صور فيها عدة عناصر متساوية تحتاج إلى رواية حكاية كاملة: الصور الجماعية، مشاهد الفعاليات",
+      "صور تريد الاحتفاظ بألوانها القوية، لأن الخطوط والنص يتوحدان بالأزرق البارد",
+      "طلب رسم يملأ الإطار أو رسوم كرتونية أو مظهر ثلاثي الأبعاد"
+    ]
+  }
+}
