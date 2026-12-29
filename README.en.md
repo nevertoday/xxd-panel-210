@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 210｜Cool Minimal Conceptual Photo Collage
+# XXD Panel 210｜Corner Miniature · Photomontage · Airmail Paper
 
 **Shrinks a photo's subject into a small photo collage with cool blue doodles, bubbles and symbols.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It looks like a shrunken old stamp pasted onto white writing paper, with a few fine grey-blue lines drawn around it and a few words in English.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Red taillights keep the car&#x27;s spirit"><br><strong>Red taillights keep the car's spirit</strong><br>In the racing car image, the pink-orange evening sky filling the frame is reduced to a pale apricot disc in the upper right, and the track turns into fine grey-blue lines, while the car's rear lights still glow red. Keep that touch of the original colour, and however small the car gets, you can still recognise it as the car racing through the original photo.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="A fine line grows from the mountain"><br><strong>A fine line grows from the mountain</strong><br>In the convenience store image, the bulky foothills and street are gone, and a fine grey-blue line extends out on each side. The line on the left arches up from the snowy slope and bends into the blank space. Your eye can follow the line outwards, so the shop and the mountain don't look like cut-outs pasted onto the page.</td>
+  </tr>
+</table>
+
+**Steal this trick:** When beginners make a collage, they often fill the background, and the lines end up competing with the photo. Shrink the real scene, use grey-blue for both lines and text, then leave one pale apricot circle. Let the supporting elements recede, and the small scene can hold its own.
+
+Copy this line:
+
+> Minimal collage on pale grey-white paper, the central real-world scene reduced to a small scale with generous blank space, surrounded by fine grey-blue lines, a pale warm geometric circle and a few delicate scattered words, a limited palette and gentle contrast.
+
+**When to use it:** For travel photos or street shots with busy backgrounds: a beach photo of someone carrying a surfboard, a little roadside shop, or a racing car.
+
+**Formerly:** Cool Minimal Conceptual Photo Collage<br>**Keywords:** Photo collage · Hand-drawn lines · Cool blue key colour · Small subject · High whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 210 prompt.
 
-- **What it looks like:** The subject is deliberately made small and shown as a photographic collage piece, with a few fine outlines, free hand-drawn lines, minimal geometric shapes, small speech bubbles or symbols around it, like passing thoughts, notes or scraps of memory, while most of the space stays empty. The ground is pale grey-white or misty white; lines, text and small shapes share one low-saturation cool blue or grey-blue, the subject keeps a little soft natural colour, and a tiny touch of peach-orange or apricot adds warmth. A few words, short phrases or bubble-like fragments in a thin, slightly irregular typeface sit among the whitespace and lines.
-- **Keywords:** Photo collage · Hand-drawn lines · Cool blue key colour · Small subject · High whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

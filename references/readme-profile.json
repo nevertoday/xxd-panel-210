@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 210｜Cool Minimal Conceptual Photo Collage: shrinks a photo's subject into a small photographic collage element, surrounded by a few fine outlines, free hand-drawn lines, minimal geometric shapes, small speech bubbles or symbolic marks like passing thoughts or notes, with the rest left open. On a pale grey-white or misty white ground, one low-saturation cool blue or grey-blue taken from the photo unifies lines, text and small shapes, the subject keeps a little soft natural colour, and a tiny touch of peach-orange or apricot adds warmth. A few words, short phrases or bubble-like fragments in a thin, slightly irregular type sit among the lines and whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-210 or asks for minimal conceptual collage, visual-note or cool-toned photo-and-doodle illustration from a photo.",
+  "skill_description": "XXD Panel 210｜Corner Miniature · Photomontage · Airmail Paper: shrinks a photo's subject into a small photographic collage element, surrounded by a few fine outlines, free hand-drawn lines, minimal geometric shapes, small speech bubbles or symbolic marks like passing thoughts or notes, with the rest left open. On a pale grey-white or misty white ground, one low-saturation cool blue or grey-blue taken from the photo unifies lines, text and small shapes, the subject keeps a little soft natural colour, and a tiny touch of peach-orange or apricot adds warmth. A few words, short phrases or bubble-like fragments in a thin, slightly irregular type sit among the lines and whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-210 or asks for minimal conceptual collage, visual-note or cool-toned photo-and-doodle illustration from a photo.",
   "short_description": "一角缩微实景·照片拼贴·航空信笺：把照片主体缩小成摄影拼贴，配冷蓝手绘线条、小气泡和符号，大片留白",
   "zh-CN": {
     "name": "一角缩微实景·照片拼贴·航空信笺",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Cool Minimal Conceptual Photo Collage",
+    "name": "Corner Miniature · Photomontage · Airmail Paper",
+    "old_name": "Cool Minimal Conceptual Photo Collage",
+    "open": "It looks like a shrunken old stamp pasted onto white writing paper, with a few fine grey-blue lines drawn around it and a few words in English.",
+    "points": [
+      {
+        "title": "Red taillights keep the car's spirit",
+        "text": "In the racing car image, the pink-orange evening sky filling the frame is reduced to a pale apricot disc in the upper right, and the track turns into fine grey-blue lines, while the car's rear lights still glow red. Keep that touch of the original colour, and however small the car gets, you can still recognise it as the car racing through the original photo.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "A fine line grows from the mountain",
+        "text": "In the convenience store image, the bulky foothills and street are gone, and a fine grey-blue line extends out on each side. The line on the left arches up from the snowy slope and bends into the blank space. Your eye can follow the line outwards, so the shop and the mountain don't look like cut-outs pasted onto the page.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "When beginners make a collage, they often fill the background, and the lines end up competing with the photo. Shrink the real scene, use grey-blue for both lines and text, then leave one pale apricot circle. Let the supporting elements recede, and the small scene can hold its own.",
+    "trick_prompt": "Minimal collage on pale grey-white paper, the central real-world scene reduced to a small scale with generous blank space, surrounded by fine grey-blue lines, a pale warm geometric circle and a few delicate scattered words, a limited palette and gentle contrast.",
+    "when": "For travel photos or street shots with busy backgrounds: a beach photo of someone carrying a surfboard, a little roadside shop, or a racing car.",
     "tagline": "Shrinks a photo's subject into a small photo collage with cool blue doodles, bubbles and symbols.",
     "look": "The subject is deliberately made small and shown as a photographic collage piece, with a few fine outlines, free hand-drawn lines, minimal geometric shapes, small speech bubbles or symbols around it, like passing thoughts, notes or scraps of memory, while most of the space stays empty. The ground is pale grey-white or misty white; lines, text and small shapes share one low-saturation cool blue or grey-blue, the subject keeps a little soft natural colour, and a tiny touch of peach-orange or apricot adds warmth. A few words, short phrases or bubble-like fragments in a thin, slightly irregular typeface sit among the whitespace and lines.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "寒色の軽やかな概念コラージュ",
-    "tagline": "写真の主役を小さな写真コラージュにし、寒色の青の手描き線、小さな吹き出し、記号を添えます。",
+    "name": "一角のミニチュア・写真コラージュ・航空書簡",
+    "old_name": "寒色の軽やかな概念コラージュ",
+    "open": "白い便箋に縮小した古い切手を1枚貼り、そのまわりに灰青色の細いペンで線をいくつか描き足して、英語を少し書いています。",
+    "points": [
+      {
+        "title": "赤いテールランプがレースカーの魂を残す",
+        "text": "レースカーの絵では、画面いっぱいに広がっていたピンクとオレンジの夕焼けは、右上の淡いアプリコット色の円盤にまとまっています。サーキットは灰青色の細い線に置き換わっています。それでも車のテールランプは赤く光っています。この色が残っているから、車がどれだけ小さくなっても、元の写真で疾走していたあの車だとわかります。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "雪山から細い線が伸びる",
+        "text": "雪山のふもとのコンビニの絵では、山裾のどっしりした感じも道もなくなり、左右に灰青色の細い線が1本ずつ伸びています。左の線は雪の斜面から弧を描いて立ち上がり、空白の中へゆるやかに続きます。線を目で追うと視線がその先へ伸び、小さな店と雪山が切り抜いて貼ったように見えません。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "コラージュ初心者は背景を詰め込みすぎて、線が写真と競いがちです。実景を小さくし、線と文字を灰青色にそろえ、淡いアプリコット色の円をひとつ残します。脇役の音量を下げると、小さな実景がしっかり引き立ちます。",
+    "trick_prompt": "薄い灰白色の紙を背景にしたミニマルなコラージュ。中心の実景を小さなサイズに縮め、広い余白を残す。まわりに彩度を抑えた灰青色の細線、淡く暖かい色の幾何学的な円、細い文字を散らして添え、呼応させる。色数を抑え、コントラストを弱める。",
+    "when": "背景がにぎやかな旅行写真やスナップ写真。サーフボードを抱えた人のビーチ写真、道端の小さな店、レースカーなど。",
+    "tagline": "写真の被写体を小さなフォトモンタージュに縮め、冷たい青の手描き線や小さな泡、記号を添えます。",
     "look": "主役はあえて小さくし、写真のコラージュとして見せます。周りには細い輪郭線、自由な手描きの線、ごく簡潔な幾何学形、小さな吹き出しや記号が少しだけあり、考えごとや注釈、記憶のかけらのように現れ、残りの大部分は空けておきます。地は淡いグレーがかった白か霧のような白で、線、文字、小さな図形は写真から取った低彩度の寒色の青か灰青一色でそろえ、主役には柔らかな自然の色を少し残し、ピーチオレンジや杏色をごく小さく差して温かみを添えます。数文字の言葉、短い文、吹き出しのような断片を、細く少し不揃いな書体で余白と線の間に置きます。",
     "traits": [
-      "写真コラージュ",
+      "フォトモンタージュ",
       "手描きの線",
-      "寒色の青が主色",
-      "小さな主役",
-      "広い余白"
+      "冷たい青が主役の配色",
+      "小さな被写体",
+      "余白たっぷり"
     ],
     "good": [
       "はっきりした主役が一つある写真：一人の人、猫、椅子、一杯のコーヒー",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "차가운 색의 가벼운 개념 콜라주",
-    "tagline": "사진의 주인공을 작은 사진 콜라주 조각으로 줄이고, 차가운 파랑의 손그림 선과 작은 말풍선, 기호를 더합니다.",
+    "name": "한쪽의 작은 실경 · 사진 콜라주 · 항공 편지지",
+    "old_name": "차가운 색의 가벼운 개념 콜라주",
+    "open": "흰 편지지에 낡은 우표를 축소해 하나 붙이고, 둘레에 회청색 가는 펜으로 선 몇 줄을 이어 그린 뒤 영어 몇 줄을 적은 듯해요.",
+    "points": [
+      {
+        "title": "빨간 후미등이 경주차의 생기를 남겨요",
+        "text": "경주차 그림은 화면을 가득 채운 분홍빛과 주황빛 노을을 오른쪽 위의 옅은 살구색 원반 하나로 줄였어요. 회청색 가는 선이 트랙을 대신하지만, 차 뒤쪽의 빨간 후미등은 그대로 살아 있어요. 이 빨간빛을 남겨 둬서 차가 아주 작아져도 원본 사진에서 질주하던 그 차로 보여요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "설산에서 뻗은 가는 선",
+        "text": "편의점 그림은 묵직한 산기슭과 거리 풍경을 덜어내고 양쪽으로 회청색 선을 하나씩 뻗었어요. 왼쪽 선은 눈 덮인 비탈에서 둥글게 솟아올라 빈 공간으로 구불구불 이어져요. 시선이 선을 따라 바깥으로 이어져서 작은 가게와 설산이 오려 붙인 듯 어색하게 따로 보이지 않아요.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "콜라주를 처음 만들면 배경을 빈틈없이 채우고 싶어져서 선이 사진보다 더 눈에 띄어요. 실경은 작게 줄이고 선과 글자는 회청색으로 맞춘 다음, 옅은 살구색 원 하나를 남겨 보세요. 주변 요소의 존재감을 낮추면 작은 실경도 중심을 잡아요.",
+    "trick_prompt": "옅은 회백색 종이 바탕의 미니멀 콜라주, 중심 실경은 작게 축소하고 넓은 여백을 둔 구성, 주변에는 채도를 낮춘 회청색 가는 선과 옅고 따뜻한 색의 기하학적 원, 가늘게 흩어진 글자로 호응, 제한된 색상과 부드러운 대비",
+    "when": "배경이 복잡한 여행 사진이나 거리 사진: 서핑보드를 든 사람의 해변 사진, 길가의 작은 가게, 경주차.",
+    "tagline": "사진 속 주인공을 작은 사진 콜라주로 줄이고, 차가운 파랑의 손그림 선과 작은 기포, 기호를 더해요.",
     "look": "주인공은 일부러 작게 만들어 사진 콜라주 조각으로 보여 주고, 둘레에는 가는 윤곽선, 자유로운 손그림 선, 아주 단순한 기하 도형, 작은 말풍선이나 기호가 조금 있어 스치는 생각, 메모, 기억의 조각처럼 나타나며, 나머지 대부분은 비워 둡니다. 바탕은 연한 회백색이나 안개 같은 흰색이고, 선, 글자, 작은 도형은 사진에서 가져온 저채도의 차가운 파랑이나 회청색 한 가지로 맞추며, 주인공에는 부드러운 자연색을 조금 남기고 복숭아빛 주황이나 살구색을 아주 작게 더해 따뜻함을 줍니다. 몇 글자의 단어, 짧은 문장, 말풍선 같은 조각을 가늘고 살짝 불규칙한 글꼴로 여백과 선 사이에 둡니다.",
     "traits": [
       "사진 콜라주",
       "손그림 선",
-      "차가운 파랑 주색",
-      "작은 주인공",
-      "넓은 여백"
+      "차가운 파랑이 주조색",
+      "작은 사진 속 주인공",
+      "여백이 많은 구성"
     ],
     "good": [
       "분명한 주인공이 하나 있는 사진: 한 사람, 고양이, 의자, 커피 한 잔",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "كولاج تصويري مفاهيمي خفيف وبارد",
-    "tagline": "يصغّر عنصر الصورة إلى قطعة كولاج فوتوغرافي صغيرة، مع خطوط يدوية زرقاء باردة وفقاعات كلام صغيرة ورموز.",
+    "name": "مشهد مصغّر في زاوية · كولاج فوتوغرافي · ورق رسائل جوية",
+    "old_name": "كولاج تصويري مفاهيمي خفيف وبارد",
+    "open": "كأن طابعاً بريدياً قديماً مصغّراً لُصق على ورقة رسائل بيضاء، ثم امتدّت حوله بضعة خطوط رفيعة بالرمادي المزرق، وكُتبت بضع جمل بالإنجليزية.",
+    "points": [
+      {
+        "title": "المصابيح الحمراء تحفظ روح سيارة السباق",
+        "text": "في صورة سيارة السباق، اختُزلت السماء الممتدة بالوردي والبرتقالي عند الغروب إلى قرص بلون المشمش الباهت في أعلى اليمين، واستُبدل مضمار السباق بخط رفيع بالرمادي المزرق، فيما بقي ضوء أحمر مضاءً في مؤخرة السيارة. حين يُحتفظ بهذه اللمسة من اللون الأصلي، تظل السيارة الصغيرة هي نفسها التي كانت تندفع بسرعة في الصورة الأصلية.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "خط رفيع يمتد من الجبل الثلجي",
+        "text": "في صورة المتجر الصغير عند الجبل الثلجي، اختفى ثقل سفح الجبل والشارع، وامتدّ خطّان رفيعان بالرمادي المزرق، أحدهما من كل جانب. يرتفع الخط الأيسر في قوس من المنحدر الثلجي، ثم يلتوي ويمتدّ داخل المساحة البيضاء. تتبع العين الخط فتواصل النظر إلى الخارج، فلا يبدو المتجر الصغير والجبل الثلجي كأنهما مقصوصان وملصقان.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "حين يصنع المبتدئ كولاجاً، يميل إلى ملء الخلفية، فتنافس الخطوط الصورة على الانتباه. الحل هو تصغير المشهد الواقعي، واستخدام الرمادي المزرق للخطوط والكلمات، مع ترك قرص واحد بلون المشمش الباهت. عندما تخفت أدوار العناصر المساندة، يبرز المشهد الصغير بوضوح.",
+    "trick_prompt": "كولاج بسيط على ورق أبيض مائل إلى الرمادي، مشهد واقعي محوري مصغّر مع مساحة بيضاء واسعة، خطوط رفيعة منخفضة التشبع بالرمادي المزرق حوله، قرص هندسي بلون مشمشي باهت، وكلمات رفيعة متناثرة، ألوان قليلة وتباين خفيف.",
+    "when": "صور السفر أو الشارع ذات الخلفية المزدحمة: صورة لشخص يحمل لوح ركوب الأمواج على الشاطئ، متجر صغير على جانب الطريق، أو سيارة سباق.",
+    "tagline": "يحوّل موضوع الصورة إلى كولاج فوتوغرافي صغير، مع خطوط مرسومة يدوياً باللون الأزرق البارد وفقاعات صغيرة ورموز.",
     "look": "يُصغَّر العنصر عمداً ويُعرض قطعةَ كولاج فوتوغرافي، تحيط بها بضعة خطوط خارجية رفيعة وخطوط يدوية حرة وأشكال هندسية بسيطة جداً وفقاعات كلام صغيرة أو رموز، كأنها أفكار عابرة أو ملاحظات أو قصاصات من الذاكرة، ويبقى معظم المكان خالياً. الأرضية أبيض رمادي فاتح أو أبيض ضبابي؛ وتشترك الخطوط والنص والأشكال الصغيرة في لون واحد أزرق بارد أو أزرق رمادي قليل التشبع مأخوذ من الصورة، ويحتفظ العنصر بقليل من ألوانه الطبيعية الناعمة، وتضيف لمسة صغيرة جداً من البرتقالي الخوخي أو المشمشي دفئاً. تستقر كلمات قليلة أو عبارات قصيرة أو شذرات تشبه فقاعات الكلام، بخط رفيع غير منتظم قليلاً، بين الفراغ والخطوط.",
     "traits": [
       "كولاج فوتوغرافي",
-      "خطوط يدوية",
-      "أزرق بارد رئيسي",
-      "عنصر صغير",
-      "فراغ واسع"
+      "خطوط مرسومة يدوياً",
+      "أزرق بارد كلون سائد",
+      "موضوع صغير الحجم",
+      "مساحة بيضاء واسعة"
     ],
     "good": [
       "صور فيها عنصر واحد واضح: شخص، قطة، كرسي، فنجان قهوة",
